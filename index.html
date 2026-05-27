@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaCell</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background-color:#ffffff;
+            color:#000;
+        }
+
+        header{
+            background:#000;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:45px;
+            color:#00aaff;
+        }
+
+        header p{
+            font-size:20px;
+            margin-top:10px;
+        }
+
+        nav{
+            background:#00aaff;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-size:18px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:black;
+        }
+
+        section{
+            padding:50px;
+            min-height:100vh;
+        }
+
+        h2{
+            color:#00aaff;
+            margin-bottom:20px;
+            font-size:35px;
+        }
+
+        p{
+            font-size:20px;
+            line-height:1.8;
+        }
+
+        .contenedor{
+            display:flex;
+            flex-wrap:wrap;
+            gap:30px;
+            align-items:center;
+            justify-content:center;
+            margin-top:30px;
+        }
+
+        .card{
+            background:#f4f4f4;
+            width:300px;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0px 0px 10px rgba(0,0,0,0.3);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:scale(1.05);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            padding:15px;
+            color:#00aaff;
+        }
+
+        .card p{
+            padding:0 15px 20px;
+            font-size:16px;
+        }
+
+        .logo{
+            width:250px;
+            margin-top:20px;
+        }
+
+        footer{
+            background:black;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        .boton{
+            display:inline-block;
+            margin-top:20px;
+            background:#00aaff;
+            color:white;
+            padding:15px 25px;
+            text-decoration:none;
+            border-radius:10px;
+            font-size:18px;
+        }
+
+        .boton:hover{
+            background:black;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>NovaCell</h1>
+        <p>“Conectando tu mundo con tecnología.”</p>
+
+        <img class="logo" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000&auto=format&fit=crop" alt="Logo NovaCell">
+    </header>
+
+    <!-- MENU -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#productos">Productos</a>
+        <a href="#reparacion">Reparación</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- PAGINA 1 -->
+    <section id="inicio">
+        <h2>Bienvenidos a NovaCell</h2>
+
+        <p>
+            NovaCell es un negocio dedicado a la venta de celulares,
+            accesorios y reparación de dispositivos móviles.
+            Nuestro objetivo es brindar productos tecnológicos de buena calidad
+            y un servicio rápido y confiable para todos nuestros clientes.
+        </p>
+
+        <div class="contenedor">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?q=80&w=1000&auto=format&fit=crop">
+                <h3>Celulares Modernos</h3>
+                <p>Los mejores smartphones con tecnología moderna y diseños innovadores.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=1000&auto=format&fit=crop">
+                <h3>Accesorios</h3>
+                <p>Fundas, cargadores, audífonos y protectores de pantalla de excelente calidad.</p>
+            </div>
+
+        </div>
+
+        <a class="boton" href="#nosotros">Conocer más</a>
+    </section>
+
+    <!-- PAGINA 2 -->
+    <section id="nosotros" style="background:#f4f4f4;">
+
+        <h2>¿Quiénes Somos?</h2>
+
+        <p>
+            NovaCell está dirigido a jóvenes, estudiantes y adultos que buscan
+            tecnología moderna a precios accesibles.
+            Nos caracterizamos por ofrecer atención amable, productos de calidad
+            y rapidez en nuestros servicios.
+        </p>
+
+        <div class="contenedor">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1526738549149-8e07eca6c147?q=80&w=1000&auto=format&fit=crop">
+                <h3>Tecnología</h3>
+                <p>Representamos innovación y modernidad para nuestros clientes.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1000&auto=format&fit=crop">
+                <h3>Atención</h3>
+                <p>Brindamos servicio rápido, confiable y profesional.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PAGINA 3 -->
+    <section id="productos">
+
+        <h2>Nuestros Productos</h2>
+
+        <div class="contenedor">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?q=80&w=1000&auto=format&fit=crop">
+                <h3>Smartphones</h3>
+                <p>Equipos modernos con excelente rendimiento y calidad.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1601593346740-925612772716?q=80&w=1000&auto=format&fit=crop">
+                <h3>Audífonos</h3>
+                <p>Audífonos inalámbricos con sonido de alta calidad.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?q=80&w=1000&auto=format&fit=crop">
+                <h3>Cargadores</h3>
+                <p>Cargadores rápidos y seguros para todo tipo de celulares.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PAGINA 4 -->
+    <section id="reparacion" style="background:#f4f4f4;">
+
+        <h2>Servicio de Reparación</h2>
+
+        <p>
+            En NovaCell ofrecemos reparación de dispositivos móviles,
+            cambio de pantalla, batería, software y mantenimiento general.
+            Nuestro servicio es rápido, seguro y confiable.
+        </p>
+
+        <div class="contenedor">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=1000&auto=format&fit=crop">
+                <h3>Reparación Profesional</h3>
+                <p>Soluciones rápidas para celulares dañados.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1000&auto=format&fit=crop">
+                <h3>Calidad Garantizada</h3>
+                <p>Utilizamos herramientas modernas y piezas de calidad.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PAGINA 5 -->
+    <section id="contacto">
+
+        <h2>Contacto</h2>
+
+        <p>
+            ¡Visítanos y conecta tu mundo con tecnología!
+        </p>
+
+        <br>
+
+        <p><strong>Nombre:</strong> NovaCell</p>
+        <p><strong>Slogan:</strong> “Conectando tu mundo con tecnología.”</p>
+        <p><strong>Colores:</strong> Azul eléctrico, negro y blanco.</p>
+        <p><strong>Logo:</strong> Letra N con estilo tecnológico y un celular moderno.</p>
+
+        <div class="contenedor">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=1000&auto=format&fit=crop">
+                <h3>NovaCell</h3>
+                <p>La mejor opción en tecnología y accesorios.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+        <h3>NovaCell © 2026</h3>
+        <p>Conectando tu mundo con tecnología.</p>
+    </footer>
+
+</body>
+</html>
